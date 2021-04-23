@@ -1,1 +1,1 @@
-w
+© 2021 Anime Fans Nederland
